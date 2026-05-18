@@ -1,0 +1,7 @@
+[
+  {"id": 1, "name": "Sea View Resort", "city": "Goa", "price_per_night": 3200, "rating": 4, "type": "Resort"},
+  {"id": 2, "name": "Taj Exotica", "city": "Goa", "price_per_night": 12000, "rating": 5, "type": "Luxury"},
+  {"id": 3, "name": "Lemon Tree", "city": "Delhi", "price_per_night": 4500, "rating": 4, "type": "Business"},
+  {"id": 4, "name": "Baga Beach Stay", "city": "Goa", "price_per_night": 1500, "rating": 3, "type": "Budget"},
+  {"id": 5, "name": "The Oberoi", "city": "Mumbai", "price_per_night": 15000, "rating": 5, "type": "Luxury"}
+]

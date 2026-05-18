@@ -1,0 +1,9 @@
+[
+  {"id": 1, "name": "Baga Beach", "city": "Goa", "type": "Beach", "rating": 4.5},
+  {"id": 2, "name": "Basilica of Bom Jesus", "city": "Goa", "type": "Heritage", "rating": 4.8},
+  {"id": 3, "name": "Calangute Beach", "city": "Goa", "type": "Beach", "rating": 4.3},
+  {"id": 4, "name": "Red Fort", "city": "Delhi", "type": "Heritage", "rating": 4.6},
+  {"id": 5, "name": "Qutub Minar", "city": "Delhi", "type": "Heritage", "rating": 4.7},
+  {"id": 6, "name": "Marine Drive", "city": "Mumbai", "type": "Landmark", "rating": 4.5},
+  {"id": 7, "name": "Gateway of India", "city": "Mumbai", "type": "Heritage", "rating": 4.7}
+]

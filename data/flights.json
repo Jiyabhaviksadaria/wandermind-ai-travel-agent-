@@ -1,0 +1,7 @@
+[
+  {"id": 1, "airline": "IndiGo", "origin": "Delhi", "destination": "Goa", "price": 4800, "departure": "14:00", "arrival": "16:30"},
+  {"id": 2, "airline": "Air India", "origin": "Delhi", "destination": "Goa", "price": 5500, "departure": "10:00", "arrival": "12:45"},
+  {"id": 3, "airline": "SpiceJet", "origin": "Mumbai", "destination": "Goa", "price": 3200, "departure": "08:00", "arrival": "09:15"},
+  {"id": 4, "airline": "Vistara", "origin": "Bangalore", "destination": "Delhi", "price": 6200, "departure": "18:00", "arrival": "20:45"},
+  {"id": 5, "airline": "IndiGo", "origin": "Delhi", "destination": "Mumbai", "price": 3500, "departure": "07:00", "arrival": "09:15"}
+]
