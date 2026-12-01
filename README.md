@@ -1,6 +1,6 @@
 # 🌊 WanderMind AI — Agentic Travel Planning Assistant
 
-> An intelligent, autonomous travel planner powered by **LangChain + LangGraph + Groq (Llama 3.3)** and a premium **Streamlit** frontend. The agent autonomously searches flights, hotels, attractions, live weather, and estimates your budget — all in one click.
+> An intelligent, autonomous travel planner powered by **LangChain + LangGraph + Groq (`openai/gpt-oss-120b`)** and a premium **Streamlit** frontend. The agent autonomously searches flights, hotels, attractions, live weather, and estimates your budget — all in one click.
 
 ---
 
@@ -72,7 +72,7 @@ GROQ_API_KEY=your_groq_api_key_here
 ```
 
 > 💡 **Get a free Groq API key** at [https://console.groq.com](https://console.groq.com)  
-> The model used is: `llama-3.3-70b-versatile`
+> The model used is: `openai/gpt-oss-120b`
 
 ### Step 5 — Run the Application
 
@@ -148,7 +148,7 @@ project 4/
 
 | Layer | Technology |
 |---|---|
-| **LLM** | Groq — `llama-3.3-70b-versatile` |
+| **LLM** | Groq — `openai/gpt-oss-120b` |
 | **Agent Framework** | LangGraph `create_react_agent` |
 | **Tools** | LangChain custom tools |
 | **Weather API** | Open-Meteo (free, no key needed) |
@@ -161,7 +161,7 @@ project 4/
 
 | API | Key Required | Purpose |
 |---|---|---|
-| [Groq API](https://console.groq.com) | ✅ Yes (Free) | LLM inference (Llama 3.3) |
+| [Groq API](https://console.groq.com) | ✅ Yes (Free) | LLM inference (`openai/gpt-oss-120b`) |
 | [Open-Meteo](https://open-meteo.com) | ❌ No | Real-time weather forecasts |
 
 ---
@@ -198,7 +198,7 @@ Press **Ctrl + Shift + R** in your browser to hard-refresh the page.
 ### ❌ Model not found error
 Edit `agent.py` and update the model name:
 ```python
-llm = ChatGroq(model="llama-3.3-70b-versatile")
+llm = ChatGroq(model="openai/gpt-oss-120b")
 ```
 Check available models at [https://console.groq.com/docs/models](https://console.groq.com/docs/models)
 

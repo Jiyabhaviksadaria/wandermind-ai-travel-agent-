@@ -1,7 +1,7 @@
 import streamlit as st
 import os, re, requests
 from dotenv import load_dotenv
-from agent import get_travel_agent
+from agent import run_travel_agent, TravelAgentError
 
 load_dotenv()
 
@@ -388,12 +388,10 @@ if plan_btn:
                           t1=f"{4500*duration:,}", t2=f"{2200*duration:,}")
     with st.spinner(f"✨ Crafting your {duration}-day adventure to {destination}…"):
         try:
-            if not os.getenv("GROQ_API_KEY") and not os.getenv("GEMINI_API_KEY"):
-                st.error("⚠️ No API key found. Add GROQ_API_KEY to .env")
+            if not os.getenv("GROQ_API_KEY"):
+                st.error("⚠️ No Groq API key found. Add GROQ_API_KEY to .env")
                 st.stop()
-            agent = get_travel_agent()
-            resp = agent.invoke({"messages": [("user", query)]})
-            raw = resp["messages"][-1].content
+            raw = run_travel_agent(query)
             st.session_state.result = raw
             st.session_state.sections = parse_sections(raw)
             import datetime
@@ -402,8 +400,11 @@ if plan_btn:
                 "budget":budget_pref,"date":datetime.datetime.now().strftime("%d %b %Y"),"raw":raw
             })
             st.rerun()
+        except TravelAgentError as e:
+            st.error(f"❌ {e}")
+            st.stop()
         except Exception as e:
-            st.error(f"❌ Error: {e}")
+            st.error(f"❌ Unexpected error: {e}")
             st.stop()
 
 # ── RESULTS TABS ──────────────────────────────────────────────────────────────
